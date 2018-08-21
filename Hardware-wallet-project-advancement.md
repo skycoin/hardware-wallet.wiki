@@ -14,9 +14,9 @@ It can generate addresses, sign messages or transactions and [check signatures](
 
 The hardware wallet has two buttons: Ok and Cancel. The user has to press one of these buttons when the hardware wallet requires user confirmation.
 
-It communicates with a host PC using a USB wire. Please use [Skycoin's web application](https://github.com/skycoin/skycoin) or [Skycoin Command line interface](https://github.com/skycoin/skycoin/tree/develop/cmd/cli) tools to communicate with this firmware.
+It communicates with a host PC using a USB wire. Please use [Skycoin's web application](https://github.com/skycoin/skycoin) or a [Command line interface](https://github.com/skycoin/hardware-wallet-go) tools to communicate with this firmware.
 
-More informations in tiny-firmware's [README.md](https://github.com/skycoin/services/blob/master/hardware-wallet/tiny-firmware/README.md) section 6. How to read the firmware's code.
+More informations in tiny-firmware's [README.md](https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/README.md) section 6. How to read the firmware's code.
 
 ## Firmware's security
 
@@ -105,7 +105,7 @@ There is no way back after a wipe. All the stored data is lost.
 
 ### Firmware dependencies to external code
 
-All the dependencies to external code are located in [tiny-firmware/vendor](https://github.com/skycoin/services/blob/master/hardware-wallet/tiny-firmware/vendor) directory.
+All the dependencies to external code are located in [tiny-firmware/vendor](https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/vendor) directory.
 
 It is worth mentioning 
 * [libopencm3](https://github.com/libopencm3/libopencm3) which is a library managing low level interface with STM32 microchip.
@@ -127,11 +127,10 @@ In case of problem reopen [this issue](https://github.com/skycoin/services/issue
 
 ## Notes for developpers
 
-A [travis build](https://github.com/skycoin/services/blob/master/.travis.yml) was created for hardware wallet's code.
+A [travis build](https://github.com/skycoin/hardware-wallet/blob/master/.travis.yml) was created for hardware wallet's code.
 
 It is the build called "language C". For now it only checks emulator compiles successfully. But later it should:
 **TODO** [issue #136](https://github.com/skycoin/services/issues/136)
-* run go tests under [go-api-for-hardware-wallet](https://github.com/skycoin/services/blob/master/hardware-wallet/go-api-for-hardware-wallet/)
 * run a linter for C code quality
 * compile firmware for STM32 target. Check firmware size for instance.
 
@@ -143,5 +142,3 @@ Known bugs and possible improvements:
 * the "MAGIC" four letters used by the bootloader to recognize skycoin firmware are still: TRZR, should be changed for SKCN or SKYN
 * When the device is waiting for a Pin code it waits forever until the PIN code message arrives [see this issue](https://github.com/skycoin/services/issues/135)
 * Decide and fix check signature feature behaviour: [issue #138](https://github.com/skycoin/services/issues/138)
-
-Integration with the web wallet: see [this wiki page](https://github.com/skycoin/services/wiki/Hardware-wallet-integration-with-skycoin-web-wallet)
