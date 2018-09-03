@@ -129,15 +129,13 @@ In case of problem reopen [this issue](https://github.com/skycoin/services/issue
 
 A [travis build](https://github.com/skycoin/hardware-wallet/blob/master/.travis.yml) was created for hardware wallet's code.
 
-It is the build called "language C". For now it only checks emulator compiles successfully. But later it should:
-**TODO** [issue #136](https://github.com/skycoin/services/issues/136)
-* run a linter for C code quality
-* compile firmware for STM32 target. Check firmware size for instance.
+Make sure the travis build pass after every push.
+
+All the issues related to skycoin hardware wallet appear in this [github project](https://github.com/skycoin/services/projects/1).
 
 ## Other TODOs
 
 Known bugs and possible improvements:
-* The first time the device is plugged in it displays a "Storage failure detected message" that disapears the next time the device is connected. The text message has to be changed for "Storage not initialized, please restart".
 * The Storage structure in storage.c still contain fields copied from trezor code base that we are not using anymore.
 * the "MAGIC" four letters used by the bootloader to recognize skycoin firmware are still: TRZR, should be changed for SKCN or SKYN
 * When the device is waiting for a Pin code it waits forever until the PIN code message arrives [see this issue](https://github.com/skycoin/services/issues/135)
