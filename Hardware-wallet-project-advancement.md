@@ -133,6 +133,12 @@ Make sure the travis build pass after every push.
 
 All the issues related to skycoin hardware wallet appear in this [github project](https://github.com/skycoin/services/projects/1).
 
+All the issues involving a modification in firmware's code should be tagged "[Hardware Wallet]".
+
+Check [this wiki](https://github.com/skycoin/hardware-wallet-go/wiki/Hardware-wallet-Go-integration) for information about the golang cli tools able to communicate with the device.
+
+Check [this repo](https://github.com/skycoin/hardware-wallet-js) for information about the javascript tools able to communicate with the device.
+
 ## Other TODOs
 
 Known bugs and possible improvements:
