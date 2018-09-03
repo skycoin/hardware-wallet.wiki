@@ -31,6 +31,10 @@ All the ongoing issues can be tracked using [this github project](https://github
 * A [travis build](https://github.com/skycoin/hardware-wallet-js/blob/master/.travis.yml) was created for javascript PC interface code. Make sure the travis build pass after every push.
 * Golang PC interface's travis build [do not exist yet](https://github.com/skycoin/hardware-wallet-go/issues/2)
 
+### Project's wiki
+
+* Go lang PC interface's wiki is [here](https://github.com/skycoin/hardware-wallet-go/wiki/Hardware-wallet-Go-integration)
+
 ## Firmware's features
 
 This is the firmware for the skycoin device which is intended to safely store a "seed" corresponding to a skycoin wallet.
