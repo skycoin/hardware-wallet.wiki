@@ -6,6 +6,31 @@ The project advancement is summarized on [this github project](https://github.co
 
 <!-- MarkdownTOC autolink="true" bracket="round" levels="1,2,3" -->
 
+
+## Notes for developpers
+
+### Repositories
+
+This subproject is divided in three repositories:
+
+* [firmware](https://github.com/skycoin/hardware-wallet)
+* [javacript PC interface](https://github.com/skycoin/hardware-wallet-js)
+* [golang PC interface](https://github.com/skycoin/hardware-wallet-go)
+
+### Issues tracking
+
+All the ongoing issues can be tracked using [this github project](https://github.com/skycoin/services/projects/1).
+
+* All the issues involving a modification in firmware's code are and should be tagged "[Hardware Wallet]".
+* All the issues involving a modification in [javacript PC interface](https://github.com/skycoin/hardware-wallet-js) code are and should be tagged "[Hw-Wallet-Js]".
+* All the issues involving a modification in [javacript PC interface](https://github.com/skycoin/hardware-wallet-js) code are and should be tagged "[Hw-Wallet-Go-API]".
+
+### Travis builds
+
+* A [travis build](https://github.com/skycoin/hardware-wallet/blob/master/.travis.yml) was created for firmware's code. Make sure the travis build pass after every push.
+* A [travis build](https://github.com/skycoin/hardware-wallet-js/blob/master/.travis.yml) was created for javascript PC interface code. Make sure the travis build pass after every push.
+* Golang PC interface's travis build [do not exist yet](https://github.com/skycoin/hardware-wallet-go/issues/2)
+
 ## Firmware's features
 
 This is the firmware for the skycoin device which is intended to safely store a "seed" corresponding to a skycoin wallet.
@@ -124,20 +149,6 @@ The device performs the following steps:
 - prints success or fail 
 
 In case of problem reopen [this issue](https://github.com/skycoin/services/issues/133).
-
-## Notes for developpers
-
-A [travis build](https://github.com/skycoin/hardware-wallet/blob/master/.travis.yml) was created for hardware wallet's code.
-
-Make sure the travis build pass after every push.
-
-All the issues related to skycoin hardware wallet appear in this [github project](https://github.com/skycoin/services/projects/1).
-
-All the issues involving a modification in firmware's code should be tagged "[Hardware Wallet]".
-
-Check [this wiki](https://github.com/skycoin/hardware-wallet-go/wiki/Hardware-wallet-Go-integration) for information about the golang cli tools able to communicate with the device.
-
-Check [this repo](https://github.com/skycoin/hardware-wallet-js) for information about the javascript tools able to communicate with the device.
 
 ## Other TODOs
 
