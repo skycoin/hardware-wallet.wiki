@@ -29,7 +29,7 @@ All the ongoing issues can be tracked using [this github project](https://github
 
 * A [travis build](https://github.com/skycoin/hardware-wallet/blob/master/.travis.yml) was created for firmware's code. Make sure the travis build pass after every push.
 * A [travis build](https://github.com/skycoin/hardware-wallet-js/blob/master/.travis.yml) was created for javascript PC interface code. Make sure the travis build pass after every push.
-* Golang PC interface's travis build [do not exist yet](https://github.com/skycoin/hardware-wallet-go/issues/2)
+* A [travis build](https://github.com/skycoin/hardware-wallet-go/blob/master/.travis.yml) was created for golang PC interface code. Make sure the travis build pass after every push.
 
 ### Project's wiki
 
