@@ -39,6 +39,10 @@ All the ongoing issues can be tracked using [this github project](https://github
 
 Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Skycoin-hardware-wallet) for an overview of firmware's features.
 
+## Flashing a trezor firmware in skycoin device
+
+Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Testing-skycoin-hardware-with-trezor-firmware) to see how to do it and the things you should know before doing it.
+
 ## Other TODOs
 
 Known bugs and possible improvements:
