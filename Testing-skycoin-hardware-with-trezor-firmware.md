@@ -17,3 +17,11 @@ The section "How to perform a custom signature" in skycoin hardware wallet firmw
 This post [here](https://blog.trezor.io/trezor-one-firmware-update-1-6-1-eecd0534ab95) shows that Trezor team is making a lot of effort to make their bootloader impossible to modify from a delivered device.
 
 This means that once the official trezor bootloader is flashed on a STM32F205 microprocessor it should be very very difficult to remove (if not impossible).
+
+## How to burn a firmware using st-link
+
+Check [here](https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/README.md#3-how-to-burn-the-firmware-in-the-device) for detailed information.
+
+If you already have a ST-LINK and installed its command line, the command is: 
+
+    st-flash write trezor.bin 0x08000000
