@@ -1,0 +1,19 @@
+# Testing skycoin hardware with trezor firmware
+
+## Where to get trezor firmware
+
+Check [trezor-mcu](https://github.com/trezor/trezor-mcu) repository for documentation.
+
+We can get official firmware releases like this
+
+    wget -O trezor.signed.bin https://wallet.trezor.io/data/firmware/1/trezor-1.6.1.bin
+
+## Combining a bootloader with a firmware:
+
+The section "How to perform a custom signature" in skycoin hardware wallet firmware's [README.md](https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/README.md#how-to-perform-a-custom-signature) file explains how to sign a firmware and then combine it with a bootloader into one binary file.
+
+## Beware of the memory protection
+
+This post [here](https://blog.trezor.io/trezor-one-firmware-update-1-6-1-eecd0534ab95) shows that Trezor team is making a lot of effort to make their bootloader impossible to modify from a delivered device.
+
+This means that once the official trezor bootloader is flashed on a STM32F205 microprocessor it should be very very difficult to remove (if not impossible).
