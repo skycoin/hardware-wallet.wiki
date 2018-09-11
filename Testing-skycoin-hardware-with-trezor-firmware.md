@@ -18,7 +18,7 @@ This post [here](https://blog.trezor.io/trezor-one-firmware-update-1-6-1-eecd053
 
 This means that once the official trezor bootloader is flashed on a STM32F205 microprocessor it should be very very difficult to remove (if not impossible).
 
-The memory protection is located [here](https://github.com/trezor/trezor-mcu/blob/master/setup.c#L167) in the code. Look for MEMORY_PROTECT in [setup.c](https://github.com/trezor/trezor-mcu/blob/master/setup.c.
+The memory protection is located [here](https://github.com/trezor/trezor-mcu/blob/master/setup.c#L167) in the code. Look for MEMORY_PROTECT in [setup.c](https://github.com/trezor/trezor-mcu/blob/master/setup.c).
 
 ## How to burn a firmware using st-link
 
