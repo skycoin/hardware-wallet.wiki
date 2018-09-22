@@ -41,7 +41,7 @@ Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Skycoin-hardwa
 
 ## Notes about the firmware
 
-Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Testing-skycoin-hardware-with-trezor-firmware) to see how to do it and the things you should know before doing it.
+Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Notes-about-skycoin-firmware) to see how to do it and the things you should know before doing it.
 
 ## Other TODOs
 
