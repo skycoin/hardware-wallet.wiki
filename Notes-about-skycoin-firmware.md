@@ -2,12 +2,6 @@
 
 ## Wiring st-link to program the device
 
-![](file:///home/mbenthaier/my_projects/skycoin/879023447.jpg)
-
-![](file:///home/mbenthaier/my_projects/skycoin/1125245901.jpg)
-
-![](file:///home/mbenthaier/my_projects/skycoin/891900696.jpg)
-
 ## Testing skycoin hardware with trezor firmware
 
 ### Where to get trezor firmware
