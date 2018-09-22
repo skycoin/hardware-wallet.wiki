@@ -23,7 +23,7 @@ All the ongoing issues can be tracked using [this github project](https://github
 
 * All the issues involving a modification in firmware's code are and should be tagged "[Hardware Wallet]".
 * All the issues involving a modification in [javacript PC interface](https://github.com/skycoin/hardware-wallet-js) code are and should be tagged "[Hw-Wallet-Js]".
-* All the issues involving a modification in [javacript PC interface](https://github.com/skycoin/hardware-wallet-js) code are and should be tagged "[Hw-Wallet-Go-API]".
+* All the issues involving a modification in [golang PC interface](https://github.com/skycoin/hardware-wallet-go) code are and should be tagged "[Hw-Wallet-Go-API]".
 
 ### Travis builds
 
@@ -39,7 +39,7 @@ All the ongoing issues can be tracked using [this github project](https://github
 
 Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Skycoin-hardware-wallet) for an overview of firmware's features.
 
-## Flashing a trezor firmware in skycoin device
+## Notes about the firmware
 
 Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Testing-skycoin-hardware-with-trezor-firmware) to see how to do it and the things you should know before doing it.
 
