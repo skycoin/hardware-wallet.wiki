@@ -43,7 +43,7 @@ Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Skycoin-hardwa
 
 Skycoin firmware can be downloaded [here](https://github.com/skycoin/hardware-wallet/blob/master/releases/skycoin.bin).
 
-You can also find a "[non locking](https://github.com/skycoin/hardware-wallet/blob/master/releases/skycoin.bin)" trezor release [here](https://github.com/skycoin/hardware-wallet/blob/master/releases/trezor.bin).
+You can also find a "[non locking](https://github.com/skycoin/hardware-wallet/wiki/Hardware-wallet-project-advancement#notes-about-the-firmware)" trezor release [here](https://github.com/skycoin/hardware-wallet/blob/master/releases/trezor.bin).
 The [trezor.bin](https://github.com/skycoin/hardware-wallet/blob/master/releases/trezor.bin) dowloaded from there is safe to use and will not lock the device.
 
 Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Notes-about-skycoin-firmware) to see how to do it and the things you should know before doing it.
