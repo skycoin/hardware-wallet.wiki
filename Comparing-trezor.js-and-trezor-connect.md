@@ -1,4 +1,6 @@
-# Comparing trezor.js and trezor-connect
+# Comparing trezor.js, trezor-connect and Ledger
+
+## Trezor libraries
 
 None of these libraries use node-hid (or any dependency whose name contain 'hid').
 I can be sure of that because I just grep occurencies of 'hid' in package.json file and don't find any.
@@ -40,7 +42,7 @@ Trezor.js gave up on using node-hid as mentioned in [this thread](https://github
 
 They also try to move towards more "WebUsb" and remove the need for "Trezor Bridge" for the reasons mentioned there: https://github.com/trezor/trezor-mcu/pull/260
 
-## Connect
+### Connect
 
 It does not run on a node.js application because it is looking for a 'navigator'.
 Here is the error you get when you try:
@@ -59,6 +61,20 @@ As a result it takes a bit more work to use Connect.
 ```
 <script src="https://connect.trezor.io/5/trezor-connect.js"></script>
 ```
+
+## Ledger
+
+For our concern the github main repository is [here](https://github.com/LedgerHQ/ledgerjs).
+
+And more specifically the repository for the javascript API is [hw-transport-node-hid](https://github.com/LedgerHQ/ledgerjs/tree/master/packages/hw-transport-node-hid).
+
+Good news is it is very simple and has just one dependancy: [hw-transport](https://github.com/LedgerHQ/ledgerjs/tree/master/packages/hw-transport) which is also very small.
+
+The trezor equivalent for these two repositories may be trezor-link, they have in common that they are very low level. But ledger's hw-transport repository implements a node-hid interface and it looks like they cared about windows compatibility.
+
+My opinion there is that we can copy paste some code from there to improve our low level interface without explicitely forking the repository.
+
+It is also interesting to have a look at how did they articulate it with a javascript command line interface (cli) on [hw-hid-cli](https://github.com/LedgerHQ/ledgerjs/tree/master/packages/hw-hid-cli) repository.
 
 ## Conclusion
 
@@ -98,3 +114,7 @@ Hardware-wallet-js went "straight to the point" to dialog with a skycoin device.
 Main problem is it do not manage "multi connected devices", but it could be improved by picking up the code we need from trezor.js.
 
 It strongly depends on node-hid, so we need to check node-hid can work everywhere we need it.
+
+### Should we fork Ledger's hw-transport-node-hid
+
+The code they wrote there looks easy and we could get inspiration from it. We made our messasing system using google protobuf like trezor did. Which means there is a bit of work to "hack this code" in order to make it work for our need. But given how simple the code base is that is "affordable".
