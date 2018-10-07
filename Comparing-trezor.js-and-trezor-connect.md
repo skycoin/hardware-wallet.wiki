@@ -72,8 +72,6 @@ Good news is it is very simple and has just one dependancy: [hw-transport](https
 
 The trezor equivalent for these two repositories may be trezor-link, they have in common that they are very low level. But ledger's hw-transport repository implements a node-hid interface and it looks like they cared about windows compatibility.
 
-My opinion there is that we can copy paste some code from there to improve our low level interface without explicitely forking the repository.
-
 It is also interesting to have a look at how did they articulate it with a javascript command line interface (cli) on [hw-hid-cli](https://github.com/LedgerHQ/ledgerjs/tree/master/packages/hw-hid-cli) repository.
 
 ## Conclusion
@@ -118,3 +116,5 @@ It strongly depends on node-hid, so we need to check node-hid can work everywher
 ### Should we fork Ledger's hw-transport-node-hid
 
 The code they wrote there looks easy and we could get inspiration from it. We made our messasing system using google protobuf like trezor did. Which means there is a bit of work to "hack this code" in order to make it work for our need. But given how simple the code base is that is "affordable".
+
+My opinion there is that we can copy paste some code from there to improve our low level interface without explicitely forking the repository.
