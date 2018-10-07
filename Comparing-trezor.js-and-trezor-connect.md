@@ -29,6 +29,8 @@ Trezor bridge is a golang daemon in charge of the interface with the device.
 
 ### Trezor.js
 
+Trezor project used to function with trezor.js repository until they deprecated it for trezor-connect.
+
 It is possible to run [example.js](https://github.com/trezor/trezor.js/blob/master/example/example.js) with node.js.
 It works only if trezord is running on the machine otherwise it complains it cannot connect to "https://localback.net:21324".
 
