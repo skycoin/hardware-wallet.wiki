@@ -24,6 +24,8 @@ This means that once the official trezor bootloader is flashed on a STM32F205 mi
 
 The memory protection is located [here](https://github.com/trezor/trezor-mcu/blob/master/setup.c#L167) in the code. Look for MEMORY_PROTECT in [setup.c](https://github.com/trezor/trezor-mcu/blob/master/setup.c).
 
+An unsuccessful attempt to "break in trezor lock" had been reported on [this issue](https://github.com/skycoin/hardware-wallet/issues/9).
+
 ### How to burn a firmware using st-link
 
 Check [here](https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/README.md#3-how-to-burn-the-firmware-in-the-device) for detailed information.
