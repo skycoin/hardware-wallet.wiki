@@ -52,6 +52,5 @@ Check [this wiki](https://github.com/skycoin/hardware-wallet/wiki/Notes-about-sk
 
 Known bugs and possible improvements:
 * The Storage structure in storage.c still contain fields copied from trezor code base that we are not using anymore.
-* the "MAGIC" four letters used by the bootloader to recognize skycoin firmware are still: TRZR, should be changed for SKCN or SKYN
-* When the device is waiting for a Pin code it waits forever until the PIN code message arrives [see this issue](https://github.com/skycoin/services/issues/135)
+* the "MAGIC" four letters used by the bootloader to recognize skycoin firmware are still: TRZR, should be changed for SKCN or SKYN [see this issue](https://github.com/skycoin/hardware-wallet/issues/21) When the device is waiting for a Pin code it waits forever until the PIN code message arrives [see this issue](https://github.com/skycoin/services/issues/135)
 * Decide and fix check signature feature behaviour: [issue #138](https://github.com/skycoin/services/issues/138)
