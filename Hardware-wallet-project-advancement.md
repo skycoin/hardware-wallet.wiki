@@ -21,16 +21,16 @@ This subproject is divided in three repositories:
 
 All the ongoing issues can be tracked using [this github project](https://github.com/skycoin/services/projects/1).
 
-### Tags
+#### Tags
 
 * All the issues involving a modification in firmware's code are and should be tagged "[Hardware Wallet]".
 * All the issues involving a modification in [javacript PC interface](https://github.com/skycoin/hardware-wallet-js) code are and should be tagged "[Hw-Wallet-Js]".
 * All the issues involving a modification in [golang PC interface](https://github.com/skycoin/hardware-wallet-go) code are and should be tagged "[Hw-Wallet-Go-API]".
 
 #### Labels
-The issues requiring waiting for an action from skycoin team are labelled "help wanted".
+The issues requiring waiting for an action from skycoin team are labelled "**help wanted**".
 
-The issues requiring waiting for a specification from skycoin team are labelled "question".
+The issues requiring waiting for a specification from skycoin team are labelled "**question**".
 
 ### Travis builds
 
