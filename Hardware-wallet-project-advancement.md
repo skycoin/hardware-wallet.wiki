@@ -30,8 +30,8 @@ All the ongoing issues can be tracked using [this github project](https://github
 #### Labels
 
 List of the label we use: 
-* **help wanted**: issues requiring waiting for an action from skycoin team
-* **question**: issues requiring waiting for a specification from skycoin team
+* **help wanted**: issues waiting for an action from skycoin team
+* **question**: issues waiting for a specification from skycoin team
 * **won't fix**: suggested future feature or improvement that is not relevant to work on right now
 * **enhancement**: new feature or improvement that had been asked by skycoin team, but then considered less priotary 
 
