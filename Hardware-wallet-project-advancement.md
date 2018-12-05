@@ -2,7 +2,7 @@
 # Hardware wallet project advancement
 
 This document aims at describing the features related to skycoin hardware wallet and follow up their advancement.
-The project advancement is summarized on [this github project](https://github.com/skycoin/services/projects/1)
+The project advancement is summarized on [this github project](https://github.com/orgs/skycoin/projects/8)
 
 <!-- MarkdownTOC autolink="true" bracket="round" levels="1,2,3" -->
 
@@ -19,7 +19,7 @@ This subproject is divided in three repositories:
 
 ### Issues tracking
 
-All the ongoing issues can be tracked using [this github project](https://github.com/skycoin/services/projects/1).
+All the ongoing issues can be tracked using [this github project](https://github.com/orgs/skycoin/projects/8).
 
 #### Tags
 
