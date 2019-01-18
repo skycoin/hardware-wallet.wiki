@@ -117,3 +117,7 @@ The device performs the following steps:
 - prints success or fail 
 
 In case of problem reopen [this issue](https://github.com/skycoin/services/issues/133).
+
+## Bootloader mode
+
+It is possible to update the device firmware from USB. But you need to start the device in **bootloader mode**. To do this press simultaneously both of the device's buttons while plugin it in.
