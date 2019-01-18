@@ -11,6 +11,10 @@ It communicates with a host PC using a USB wire. Please use [Skycoin's web appli
 
 More informations in tiny-firmware's [README.md](https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/README.md) section 6. How to read the firmware's code.
 
+## Updating the firmware
+
+Start the device in [bootloader mode](#bootloader-mode) and flash the firmware file over USB.
+
 ## Firmware's security
 
 ### No message to get private key
