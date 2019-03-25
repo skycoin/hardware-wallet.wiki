@@ -28,6 +28,6 @@ Please, before confirming the transaction check carefully if the data showed by 
 
 > **Warning:** If the data shown by the hardware wallet does not math what you entered in the form, CANCEL THE OPERATION, STOP USING BOTH WALLETS AND CONTACT SUPPORT, you could lose your current and future funds if that happens and you continue using the wallets.
 
-**Advanced options for sending coins:**
+### Advanced options for sending coins:
 
 You can use the advanced form of the desktop wallet for sending coins from your hardware wallet. It offers more options, but it is also more complex to use. Please use it only if you are familiar with how to send transactions.
