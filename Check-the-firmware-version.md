@@ -1,0 +1,1 @@
+**_//This feature has not yet been integrated into the desktop wallet//_**
