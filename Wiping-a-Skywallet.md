@@ -2,6 +2,8 @@ This process allows you to delete all the data on your device, making it work li
 
 To do this, press the “Wipe the device” button on the hardware wallet options window:
 
-**_//Add image of the window//_**
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/op_.png)
+
+**_//The image should have an arrow poiting to the buttom or something similar//_**
 
 After doing that, you will have to confirm the operation both in the desktop wallet and the hardware wallet. While doing this, you can select if you want to remove the wallet from the wallets list of the desktop wallet (the default option is to remove it).
