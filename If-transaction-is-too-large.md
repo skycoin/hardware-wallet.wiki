@@ -1,6 +1,8 @@
 If a transaction is too large for the hardware wallet, an error message like this might appear:
 
-**_//Add image of the error msg//_**
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/tb.png)
+
+**_//The error message will have some changes//_**
 
 If the message says that the transaction has too many outputs or destinations, you will have to send coins to fewer destinations and create one or more additional transactions to send the rest of the coins.
 
