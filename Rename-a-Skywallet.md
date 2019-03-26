@@ -1,7 +1,9 @@
-To rename a hardware wallet, simply select it from the wallets list, press the “Edit Wallet” button (the device must be connected while doing this):
+To rename a hardware wallet, simply select it from the wallets list and press the “Edit Wallet” button (the device must be connected while doing this):
 
-**_//Add image of the wallet details//_**
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/de1.png)
 
-After doing this, a modal window will be oponed, allowing you to change the name of the wallet:
+**_//The arrow on the image is not correct//_**
 
-**_//Add image of the window//_**
+After doing this, a modal window will be opened, allowing you to change the name of the wallet:
+
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/nm.png)
