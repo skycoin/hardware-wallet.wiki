@@ -13,5 +13,5 @@
   * [[Rename a Skywallet]]
   * [[If transaction is too large]]
   * [[Check the firmware version]]
-  * [[Change PIN code]]
+  * [[Manage the PIN code]]
   * [[Troubleshooting]]
