@@ -22,4 +22,12 @@ You must use the button matrix to enter the numbers of the PIN, assuming that ea
 
 For creating a new PIN, it is necessary to enter it twice (to confirm that it is correct). If the hardware wallet already has a PIN and it is being changed, it is necessary to first enter the current PIN and then the new PIN, also 2 times. The hardware wallet and the desktop wallet indicate at all times what to enter.
 
-> **Warning:** after activating the PIN code protection you will not have an option for deactivating it. If you really want to remove the PIN code protection (something that is not recomended), you will have to wipe the device and then restore it with the recovery seed.
+## Delete the PIN code:
+
+> Warning: It is not recommended to delete the PIN code, since your hardware wallet would be vulnerable in case some unauthorized person has access to it. Please avoid doing this unless it is very necessary.
+
+To delete the PIN code, simply press the “Delete PIN code” button on the hardware wallet options window and follow the instructions:
+
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/rm.png)
+
+**_//The image should have an arrow poiting to the buttom or something similar//_**
