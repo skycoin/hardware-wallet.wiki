@@ -15,3 +15,4 @@
   * [[Check the firmware version]]
   * [[Manage the PIN code]]
   * [[Troubleshooting]]
+  * [[Not yet implemented future features]]
