@@ -1,8 +1,12 @@
-First you need to download, install and open the Skycoin desktop wallet, as it is used as the main way to interact with the hardware wallet. You can download it from https://www.skycoin.net/downloads/. Please be sure to download the “Installer” version for the operating system you are using. The “Portable” and mobile versions are not compatible with the hardware wallet.
+First you need to download, install and open the Skycoin desktop wallet, as it is used as the main way to interact with the hardware wallet. You can download it from https://www.skycoin.net/downloads/.
 
 **_//Linux users may need to run this script before continuing: https://github.com/skycoin/hardware-wallet/blob/master/tiny-firmware/prepare-sky-hw.sh . Maybe the script should be stored on another place, like the downloads page of the website//_**
 
+**_//For being able to use the hardware wallet the hardware wallet daemon must be running. However, it is not yet totally clear what this process will be like.//_**
+
 Before continuing, make sure the hardware wallet is connected.
+
+## First steps:
 
 After opening the desktop wallet, if no wallet has yet been added to it, the blue wizard screen will be displayed, allowing you to create a new wallet. In this case, since the goal is not to create a software wallet but use the hardware wallet, ignore the form and simply press the “Using a hardware wallet?” button:
 
@@ -12,7 +16,22 @@ If one or more wallets had already been added to the desktop wallet, then you wo
 
 ![](https://github.com/Senyoret1/hw-manual-images/blob/master/bt2.png)
 
-After pressing any of those buttons, and if the hardware wallet screen shows the “NEEDS SEED!” message, the desktop wallet will show this window:
+After pressing any of those buttons, if the device has not been initialized before, you will have to install a firmware to it, following the instructions indicated in the next section. If you have already installed a firmware to the device, you can ignore the next section and jump to the following one. Please see the [[How to check whether device is genuine]] section to know in which state the device should be if it is being used for the first time.
+
+## Installing the firmware:
+
+If the device does not have a firmware, after following the previous steps the updater window will be opened:
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/fu3.png)
+
+**_//The UI currently ask the user to connect the device in "firmware mode", but it has to say "bootloader mode". It will be fixed. Also, A message telling the user that he can ignore the warnings if he is configuring the device for the first time will be added.//_**
+
+After accepting the operation in the computer, you just have to follow the instructions in the device. The process should take only a few seconds.
+
+While installing the firmware, some problem or an accidental cancelation via the device physical buttons could prevent the process from finishing correctly. If this happens, you just have to retry the process, but please disconnect and reconnect the device before doing it. Also, you could need to close and reopen the desktop wallet if it does not allow to start the process again.
+
+## Configuring the device:
+
+If the hardware wallet has a firmware and its screen shows the “NEEDS SEED!” message, the desktop wallet will show this window:
 
 ![](https://github.com/Senyoret1/hw-manual-images/blob/master/uc.png)
 
