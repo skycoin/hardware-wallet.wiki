@@ -18,6 +18,8 @@ To start the updating process, you just have to accept the alert window mentione
 
 ![](https://github.com/Senyoret1/hw-manual-images/blob/master/fu3.png)
 
+**_//The UI currently ask the user to connect the device in "firmware mode", but it has to say "bootloader mode". It will be fixed. Also, A message telling the user that he can ignore the warnings if he is configuring the device for the first time will be added.//_**
+
 It will ask you to connect the hardware wallet in firmware mode before continuing. To do that, you just need to discconect the device from the computer an reconnect it while pressing its two phisical buttoms.
 
 When a hardware wallet is connected in firmware mode, its screen shows something similar to one of the following two images:
