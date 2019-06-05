@@ -21,9 +21,8 @@ After pressing any of those buttons, if the device has not been initialized befo
 ## Installing the firmware:
 
 If the device does not have a firmware, after following the previous steps the updater window will be opened:
-![](https://github.com/Senyoret1/hw-manual-images/blob/master/fu3.png)
 
-**_//The UI currently ask the user to connect the device in "firmware mode", but it has to say "bootloader mode". It will be fixed. Also, A message telling the user that he can ignore the warnings if he is configuring the device for the first time will be added.//_**
+![](https://github.com/Senyoret1/hw-manual-images/blob/master/fu4.png)
 
 After accepting the operation in the computer, you just have to follow the instructions in the device. The process should take only a few seconds.
 
